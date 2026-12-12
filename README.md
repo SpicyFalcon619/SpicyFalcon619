@@ -34,7 +34,7 @@
 | [**Mandela Catalogue Field Guide**](https://github.com/SpicyFalcon619/mandela-catalogue) | Full-stack fan site with accounts, moderation and an admin CMS (Next.js, SQLite/Turso). [Live](https://mandela-catalogue.vercel.app) |
 | [**Wastopia**](https://project-wastopia.vercel.app/) | Blockchain waste tracking. Best Emerging Team, UIU CSE FEST 2025 |
 | [**YT-DeepNote**](https://github.com/SpicyFalcon619/YT-DeepNote) | Chrome extension for timestamped notes with Notion sync |
-| [**ClearPath**](https://github.com/SpicyFalcon619/ClearPath) | University clearance system (PHP / MySQL) |
+| [**Shetu**](https://github.com/team-anomaly-ai/shetu-congress) | AI copilot that keeps a job safe through planned leave, built with Team Anomaly: the AI proposes, rules written as code check, people decide. Finalist, International AI Builders Congress 2026. [Live](https://shetu-congress.vercel.app) |
 
 More on the [portfolio](https://spicyfalcon619.github.io) and the [desktop-style portfolio](https://spicyfalcon-os.vercel.app).
 
