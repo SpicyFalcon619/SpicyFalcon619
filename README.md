@@ -47,14 +47,14 @@ More on the [portfolio](https://spicyfalcon619.github.io) and the [desktop-style
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 9 hrs 43 mins
+Total Time: 10 hrs 13 mins
 
-Other         7 hrs 27 mins         ███████████░░░░░░░░░░░░░░   43.36 %
-Markdown      2 hrs 56 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.11 %
-JavaScript    2 hrs 11 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.78 %
-Python        1 hr 40 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.79 %
-Text          41 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 %
-JSON          36 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 %
+Other         6 hrs 50 mins         ██████████░░░░░░░░░░░░░░░   40.08 %
+Python        3 hrs 20 mins         █████░░░░░░░░░░░░░░░░░░░░   19.59 %
+JavaScript    1 hr 53 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.09 %
+Markdown      1 hr 52 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.96 %
+Text          41 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 %
+JSON          36 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 %
 ```
 
 <!--END_SECTION:waka-->
