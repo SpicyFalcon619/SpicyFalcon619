@@ -10,7 +10,9 @@
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=15&pause=1800&color=38BDF8&center=true&vCenter=true&width=620&height=36&lines=3rd-year+CSE+%40+United+International+University;Machine+Learning+%26+AI;Systems+programming+%2B+Linux;Valorant+%2B+Rubik%27s+cubes" alt="3rd-year CSE at United International University. Machine Learning and AI. Systems programming and Linux. Valorant and Rubik's cubes." />
 </a>
 
-<sub>[GitHub](https://github.com/SpicyFalcon619) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/ahmad-maruf-hossain/) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/spicy_falconn/) &nbsp;/&nbsp; [Email](mailto:a.marufhossain619@gmail.com)</sub>
+<sub>[Portfolio](https://spicyfalcon619.github.io) &nbsp;/&nbsp; [GitHub](https://github.com/SpicyFalcon619) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/ahmad-maruf-hossain/) &nbsp;/&nbsp; [ORCID](https://orcid.org/0009-0007-2157-108X) &nbsp;/&nbsp; [X](https://x.com/SpicyFalcon619) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/spicy_falconn/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/spicy.falcon/) &nbsp;/&nbsp; [Email](mailto:a.marufhossain619@gmail.com)</sub>
+
+<p>Ahmad Maruf Hossain, also known as SpicyFalcon619 or SpicyFalcon. CSE undergraduate at United International University in Dhaka and lab Undergraduate Assistant. I work on machine learning, AI and data science, and on human-centred AI with my team. Headed for AI engineering, backend and AI research.</p>
 
 <br />
 
