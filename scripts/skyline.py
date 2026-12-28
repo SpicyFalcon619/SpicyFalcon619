@@ -9,6 +9,7 @@ API response with --from-json, which is how the design is previewed offline.
 """
 
 import argparse
+import datetime
 import json
 import math
 import os
@@ -28,6 +29,34 @@ W, H = 900, 220
 BUILD_W, GAP = 13, 3
 BASE = 172  # y of the ground line
 MARGIN_X = 6
+
+
+# The falcon, two wing beats of it: one letter is one pixel.
+FALCON = [
+    ["..b.......b..", "..bb.....bb..", "...bbb.bbb...", "....bbbbb....", "......bbba...", ".....bb......"],
+    [".............", ".............", ".....bbb.....", "..bbbbbbbbb..", "bbb...bbba.bb", ".....bb......"],
+]
+
+
+def pixels(rows: list, colours: dict, size: int) -> str:
+    return "".join(f'<rect x="{x * size}" y="{y * size}" width="{size}" height="{size}" fill="{colours[c]}"/>'
+                   for y, row in enumerate(rows) for x, c in enumerate(row) if c in colours)
+
+
+def moon(now: datetime.datetime) -> str:
+    """Tonight's moon as Dhaka sees it, in 3px dots: how much is lit follows its real age."""
+    age = ((now - datetime.datetime(2000, 1, 6, 18, 14, tzinfo=datetime.timezone.utc)).total_seconds() / 86400) % 29.530588
+    phase = age / 29.530588 * 2 * math.pi
+    r, size, o = 5, 3, []
+    for y in range(-r, r + 1):
+        half = math.sqrt(max(0.0, (r + 0.4) ** 2 - y * y))
+        for x in range(-r, r + 1):
+            if abs(x) > half:
+                continue
+            edge = half * math.cos(phase)  # where the shadow ends on this row
+            lit = x > edge if phase < math.pi else x < -edge
+            o.append(f'<rect x="{(x + r) * size}" y="{(y + r) * size}" width="{size}" height="{size}" fill="{"#E8EDF6" if lit else "#151D30"}"/>')
+    return "".join(o)
 
 
 def fetch(user: str) -> dict:
@@ -57,7 +86,10 @@ def render(data: dict) -> str:
     .w{{animation:tw 5s ease-in-out infinite}}
     @keyframes rise{{from{{transform:scaleY(0);opacity:0}}to{{transform:scaleY(1);opacity:1}}}}
     @keyframes tw{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}
-    @media (prefers-reduced-motion:reduce){{.b,.w{{animation:none}}}}
+    .fly{{animation:fly 26s linear infinite}}.f1{{animation:beat .5s steps(1) infinite}}.f2{{animation:beat .5s steps(1) -.25s infinite}}
+    @keyframes fly{{0%{{transform:translate(-40px,58px)}}50%{{transform:translate({W // 2}px,30px)}}100%{{transform:translate({W + 40}px,52px)}}}}
+    @keyframes beat{{0%{{opacity:1}}50%{{opacity:0}}}}
+    @media (prefers-reduced-motion:reduce){{.b,.w,.f1,.f2{{animation:none}}.f1{{opacity:0}}.fly{{animation:none;transform:translate({W // 2}px,30px)}}}}
     text{{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
     """
     out.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
@@ -70,6 +102,8 @@ def render(data: dict) -> str:
         x = (i * 67 + 31) % (W - 20) + 10
         y = (i * 29 + 11) % 60 + 12
         out.append(f'<rect x="{x}" y="{y}" width="2" height="2" fill="{MUTED}" opacity=".55"/>')
+
+    out.append(f'<g transform="translate({W - 92} 16)">{moon(datetime.datetime.now(datetime.timezone.utc))}</g>')
 
     left = MARGIN_X + (W - 2 * MARGIN_X - len(weeks) * (BUILD_W + GAP) + GAP) / 2
     for i, (week, s) in enumerate(zip(weeks, sums)):
@@ -98,6 +132,10 @@ def render(data: dict) -> str:
             g.append(f'<rect{cls}{style} x="{wx}" y="{wy}" width="4" height="4" fill="{colour}"/>')
         g.append("</g>")
         out.append("".join(g))
+
+    # In front of the towers, on its way home
+    wings = {"b": "#8FA6D6", "a": "#FFB454"}
+    out.append('<g class="fly">' + "".join(f'<g class="f{i + 1}">{pixels(f, wings, 2)}</g>' for i, f in enumerate(FALCON)) + "</g>")
 
     out.append(f'<rect x="0" y="{BASE}" width="{W}" height="2" fill="{GROUND}"/>')
     out.append(f'<text x="14" y="{H - 22}" fill="{MUTED}">{total} contributions in the last year</text>')

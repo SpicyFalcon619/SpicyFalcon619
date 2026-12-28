@@ -26,26 +26,52 @@
 
 <br />
 
-## Selected work
+<h3 align="center"><img src="assets/bar-work.svg" width="860" alt="Selected work" /></h3>
+
+<p align="center">
+<a href="https://shetu-congress.vercel.app"><img src="assets/work/shetu.svg" width="416" alt="Shetu: AI copilot that keeps a job safe through a long leave" /></a>
+<a href="https://nestly-core.vercel.app"><img src="assets/work/nestly.svg" width="416" alt="Nestly: student housing near Dhaka's campuses, every bill shown first" /></a>
+<a href="https://otium-library.vercel.app"><img src="assets/work/otium.svg" width="416" alt="Otium: films, series, anime, games and music in one library, as a native Windows app" /></a>
+<a href="https://spicyfalcon619.github.io/ml-research-journey/"><img src="assets/work/guides.svg" width="416" alt="Field Guides: Java, machine learning and AI engineering, where every example runs in the browser" /></a>
+<a href="https://spicyfalcon-os.vercel.app"><img src="assets/work/os.svg" width="416" alt="SpicyFalcon OS: a working Windows 7 desktop as a portfolio" /></a>
+<a href="https://github.com/SpicyFalcon619/YT-DeepNote"><img src="assets/work/deepnote.svg" width="416" alt="YT DeepNote: notes that remember the second of the video they were written at" /></a>
+</p>
+
+<details>
+<summary>&nbsp;<b>ls -l ~/work</b> &nbsp;every project in words, with all its links</summary>
+
+<br />
 
 | | |
 |---|---|
 | [**Nestly**](https://github.com/SpicyFalcon619/nestly-core) | Student housing and flatmate matching near Dhaka campuses, built with Sadia Noman Tonni, Nazha Tarannum Roza and Mohammad Mahadi Hasan on Next.js and Supabase. My proudest build, a fully original idea. [Live](https://nestly-core.vercel.app) |
-| [**Otium**](https://github.com/otium-library/otium) | Native Windows app that keeps films, series, anime, games and music in one library: C# and WinUI 3 with a Python engine, in the [Microsoft Store](https://apps.microsoft.com/detail/9P35J2MG8DQH), now developed with a friend. [Website](https://otium-library.vercel.app) |
+| [**Otium**](https://github.com/otium-library/otium) | Native Windows app that keeps films, series, anime, games and music in one library: C# and WinUI 3 with a Python engine, in the [Microsoft Store](https://apps.microsoft.com/detail/9P35J2MG8DQH), started alone, now working as a team. [Website](https://otium-library.vercel.app) |
 | **Field Guides** | Interactive guides where every example runs in the browser: [Java](https://spicyfalcon619.github.io/java-field-guide/) (UIU's OOP courses), [Machine Learning](https://spicyfalcon619.github.io/ml-research-journey/) and [AI Engineering](https://spicyfalcon619.github.io/ai-engineering-journey/) |
+| [**SpicyFalcon OS**](https://spicyfalcon-os.vercel.app) | My other portfolio, as a working Windows 7 desktop with games, DOOM and 33 hidden things. [Code](https://github.com/SpicyFalcon619/spicyfalcon-os) |
 | [**Drawer 378**](https://spicyfalcon619.github.io/University/) | My whole CSE degree as a searchable archive: 3,000+ files, 37 courses, in-page viewer and folder zips |
 | [**Mandela Catalogue Field Guide**](https://github.com/SpicyFalcon619/mandela-catalogue) | Full-stack fan site with accounts, moderation and an admin CMS (Next.js, SQLite/Turso). [Live](https://mandela-catalogue.vercel.app) |
 | [**Wastopia**](https://project-wastopia.vercel.app/) | Concept for blockchain waste tracking. Best Emerging Team, UIU CSE FEST 2025 |
 | [**YT-DeepNote**](https://github.com/SpicyFalcon619/YT-DeepNote) | Chrome extension for timestamped notes with Notion sync |
 | [**Shetu**](https://github.com/team-anomaly-ai/shetu-congress) | AI copilot that keeps a job safe through planned leave, built with Team_Anomaly: the AI proposes, rules written as code check, people decide. Finalist, International AI Builders Congress 2026. [Live](https://shetu-congress.vercel.app) |
 
-More on the [portfolio](https://spicyfalcon619.github.io) and the [desktop-style portfolio](https://spicyfalcon-os.vercel.app).
+</details>
 
-## Stack
+<p align="center"><sub>More on the <a href="https://spicyfalcon619.github.io">portfolio</a> and the <a href="https://spicyfalcon-os.vercel.app">desktop-style portfolio</a>.</sub></p>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,react,nextjs,php,mysql,linux,git&theme=dark" alt="C, C++, Java, Python, JavaScript, TypeScript, React, Next.js, PHP, MySQL, Linux, Git" />
+<h3 align="center"><img src="assets/bar-stack.svg" width="860" alt="Stack" /></h3>
 
-## This week
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,cs,js,ts,react,nextjs,php,mysql,linux,git&theme=dark" alt="Python, C, C++, Java, C#, JavaScript, TypeScript, React, Next.js, PHP, MySQL, Linux, Git" />
+</p>
+
+<h3 align="center"><img src="assets/bar-week.svg" width="860" alt="This week" /></h3>
+
+<p align="center"><img src="https://raw.githubusercontent.com/SpicyFalcon619/SpicyFalcon619/output/week.svg" width="860" alt="This week's coding time by language, as a system monitor" /></p>
+
+<details>
+<summary>&nbsp;The same numbers as text</summary>
+
+<br />
 
 <!--START_SECTION:waka-->
 
@@ -61,3 +87,5 @@ Kotlin        1 hr 12 mins          ▓░░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+
+</details>

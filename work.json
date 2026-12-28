@@ -1,0 +1,8 @@
+[
+  { "id": "shetu", "path": "~/work/shetu", "mark": "finalist", "title": "Shetu", "text": ["AI copilot that keeps a job safe through a long leave.", "The AI proposes, rules check, people decide."], "with": "with Team_Anomaly" },
+  { "id": "nestly", "path": "~/work/nestly", "mark": "live", "title": "Nestly", "text": ["Student housing near Dhaka's campuses, every bill", "shown first. The build I'm proudest of."], "with": "team of four" },
+  { "id": "otium", "path": "~/work/otium", "mark": "microsoft store", "title": "Otium", "text": ["Films, series, anime, games and music in one library,", "as a native Windows app."], "with": "started alone, now a team" },
+  { "id": "guides", "path": "~/work/field-guides", "mark": "live", "title": "Field Guides", "text": ["Java, machine learning and AI engineering, where", "every example runs in the browser."], "with": "three guides" },
+  { "id": "os", "path": "~/work/spicyfalcon-os", "mark": "live", "title": "SpicyFalcon OS", "text": ["My other portfolio, as a working Windows 7 desktop", "with 33 things hidden in it."], "with": "react" },
+  { "id": "deepnote", "path": "~/work/yt-deepnote", "mark": "chrome", "title": "YT DeepNote", "text": ["Notes that remember the second of the video they", "were written at, with Notion sync."], "with": "extension" }
+]
