@@ -1,11 +1,10 @@
 """Draws the still parts of the profile: one tiled window per project, and the bar above each section.
 
-What the windows say lives in work.json, their pictures in assets/shots. Run it after changing either one:
+What the windows say lives in work.json. Run it after changing that:
 
     python scripts/windows.py
 """
 
-import base64
 import html
 import json
 import os
@@ -17,15 +16,13 @@ BG, LINE, MUTED, TEXT, SOFT = "#0A0D12", "#1B2540", "#6F80A6", "#E6EDF7", "#A9B6
 SKY, BLUE, AMBER = "#38BDF8", "#4D8DFF", "#FFB454"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace"
 
-W, H, BAR, SHOT = 416, 352, 28, 224
+W, H, BAR = 416, 134, 28
 SECTIONS = [("work", "Selected work"), ("stack", "Stack"), ("week", "This week")]
 esc = html.escape
 
 
 def window(p: dict) -> str:
-    with open(os.path.join(ROOT, "assets", "shots", p["id"] + ".webp"), "rb") as f:
-        shot = base64.b64encode(f.read()).decode()
-    y = BAR + SHOT
+    y = BAR
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{esc(p["title"])}">',
          f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{SKY}"/><stop offset=".45" stop-color="{BLUE}"/><stop offset="1" stop-color="{LINE}"/></linearGradient>'
          f'<clipPath id="c"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="7"/></clipPath></defs>',
@@ -33,8 +30,7 @@ def window(p: dict) -> str:
          f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{BG}"/>',
          f'<text x="13" y="19" font-size="11.500" fill="{MUTED}">{esc(p["path"])}</text>',
          f'<text x="{W - 13}" y="19" font-size="11.500" fill="{AMBER}" text-anchor="end">{esc(p["mark"])}</text>',
-         f'<image href="data:image/webp;base64,{shot}" x="0" y="{BAR}" width="{W}" height="{SHOT}" preserveAspectRatio="xMidYMin slice"/>',
-         f'<path d="M0 {BAR}.5H{W}M0 {y}.5H{W}" stroke="{LINE}"/>',
+         f'<path d="M0 {BAR}.5H{W}" stroke="{LINE}"/>',
          f'<text x="14" y="{y + 30}" font-size="17" font-weight="700" fill="{TEXT}">{esc(p["title"])}</text>',
          f'<text x="{W - 13}" y="{y + 29}" font-size="11.500" fill="{MUTED}" text-anchor="end">{esc(p["with"])}</text>']
     for i, line in enumerate(p["text"]):
