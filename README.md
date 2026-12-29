@@ -34,7 +34,7 @@
 <a href="https://otium-library.vercel.app"><img src="assets/work/otium.svg" width="416" alt="Otium: films, series, anime, games and music in one library, as a native Windows app" /></a>
 <a href="https://spicyfalcon619.github.io/ml-research-journey/"><img src="assets/work/guides.svg" width="416" alt="Field Guides: Java, machine learning and AI engineering, where every example runs in the browser" /></a>
 <a href="https://spicyfalcon-os.vercel.app"><img src="assets/work/os.svg" width="416" alt="SpicyFalcon OS: a working Windows 7 desktop as a portfolio" /></a>
-<a href="https://github.com/SpicyFalcon619/YT-DeepNote"><img src="assets/work/deepnote.svg" width="416" alt="YT DeepNote: notes that remember the second of the video they were written at" /></a>
+<a href="https://github.com/SpicyFalcon619/notehead"><img src="assets/work/notehead.svg" width="416" alt="Notehead: notes for YouTube that remember the second of the video they were written at" /></a>
 </p>
 
 <details>
@@ -51,7 +51,7 @@
 | [**Drawer 378**](https://spicyfalcon619.github.io/University/) | My whole CSE degree as a searchable archive: 3,000+ files, 37 courses, in-page viewer and folder zips |
 | [**Mandela Catalogue Field Guide**](https://github.com/SpicyFalcon619/mandela-catalogue) | Full-stack fan site with accounts, moderation and an admin CMS (Next.js, SQLite/Turso). [Live](https://mandela-catalogue.vercel.app) |
 | [**Wastopia**](https://project-wastopia.vercel.app/) | Concept for blockchain waste tracking. Best Emerging Team, UIU CSE FEST 2025 |
-| [**YT-DeepNote**](https://github.com/SpicyFalcon619/YT-DeepNote) | Chrome extension for timestamped notes with Notion sync |
+| [**Notehead**](https://github.com/SpicyFalcon619/notehead) | Chrome extension for YouTube notes: every line keeps its time, and notes go to Markdown or Notion |
 | [**Shetu**](https://github.com/team-anomaly-ai/shetu-congress) | AI copilot that keeps a job safe through planned leave, built with Team_Anomaly: the AI proposes, rules written as code check, people decide. Finalist, International AI Builders Congress 2026. [Live](https://shetu-congress.vercel.app) |
 
 </details>

@@ -4,5 +4,5 @@
   { "id": "otium", "path": "~/work/otium", "mark": "microsoft store", "title": "Otium", "text": ["Films, series, anime, games and music in one library,", "as a native Windows app."], "with": "started alone, now a team" },
   { "id": "guides", "path": "~/work/field-guides", "mark": "live", "title": "Field Guides", "text": ["Java, machine learning and AI engineering, where", "every example runs in the browser."], "with": "three guides" },
   { "id": "os", "path": "~/work/spicyfalcon-os", "mark": "live", "title": "SpicyFalcon OS", "text": ["My other portfolio, as a working Windows 7 desktop", "with 33 things hidden in it."], "with": "react" },
-  { "id": "deepnote", "path": "~/work/yt-deepnote", "mark": "chrome", "title": "YT DeepNote", "text": ["Notes that remember the second of the video they", "were written at, with Notion sync."], "with": "extension" }
+  { "id": "notehead", "path": "~/work/notehead", "mark": "chrome", "title": "Notehead", "text": ["Notes for YouTube that remember the second of", "the video they were written at."], "with": "extension" }
 ]
